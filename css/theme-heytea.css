@@ -1,0 +1,95 @@
+/* 皮肤 2：喜茶风手绘（深度融合 DAYBOOK / 01 暖白棉纸 + 无框铅笔推勾互动 + 极简呼吸感） */
+:root[data-skin="heytea"] {
+  --font-sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", -apple-system, sans-serif;
+  --font-display: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --title-tracking: 0.06em;
+
+  --bg-page: #FAF6EE;
+  --surface-card: #FFFDF9;
+  --surface-muted: #F2EAE0;
+  --pill-bg: #EFE6D8;
+
+  --text-primary: #221E1A;
+  --text-secondary: #5C544B;
+  --text-muted: #92877C;
+  --accent-strong: #2B2520;
+  --accent-text: #8C6342;
+
+  --border-subtle: rgba(120, 102, 82, 0.14);
+  --border-strong: rgba(112, 92, 70, 0.24);
+
+  /* 非首屏模块主卡（如记账页）：轻暖纸卡 + 极细边线 */
+  --hero-bg: #FFFDF9;
+  --hero-text: #221E1A;
+  --hero-subtext: #7A7065;
+  --hero-border: #E7DEC9;
+  --hero-pill-bg: #EFE6D8;
+  --hero-pill-text: #52463A;
+  --hero-ring-backdrop: rgba(255, 253, 249, 0.92);
+  --hero-ring-track: #ECE3D3;
+  --hero-ring-fill: #8C6342;
+  --hero-ring-text-color: #221E1A;
+  --hero-shadow: 0 2px 10px rgba(72, 56, 36, 0.04);
+
+  --btn-primary-bg: #2B2520;
+  --btn-primary-text: #FAF6EE;
+  --btn-primary-shadow: none;
+  --check-border: #A09588;
+  --check-done-bg: #7A634A;
+
+  --seg-bg: #F1E9DB;
+  --seg-active-bg: #FFFDF9;
+  --seg-active-text: #221E1A;
+  --seg-active-shadow: 0 1px 4px rgba(60, 46, 30, 0.07);
+
+  --heat-0: #F3ECE0;
+  --heat-1: #E5D4BD;
+  --heat-2: #BA9269;
+  --heat-2-text: #FFFFFF;
+  --heat-3: #6D523B;
+  --heat-3-text: #FFFFFF;
+
+  --radius-card: 16px;
+  --radius-hero: 18px;
+  --radius-btn: 12px;
+  --radius-seg: 12px;
+  --shadow-card: 0 1px 4px rgba(60, 48, 32, 0.03);
+  --sticker-shadow: drop-shadow(0 6px 12px rgba(45, 34, 24, 0.11));
+
+  /* DAYBOOK 轻盈暖白底栏（软米色圆角激活块） */
+  --nav-bg: rgba(250, 246, 238, 0.96);
+  --nav-border: 1px solid #E8DFCE;
+  --nav-shadow: 0 6px 20px rgba(60, 46, 30, 0.07);
+  --nav-radius: 20px;
+  --nav-pill-radius: 14px;
+  --nav-text: #8C8276;
+  --nav-active-bg: #EFE5D3;
+  --nav-active-text: #2A241E;
+}
+
+:root[data-skin="heytea"] .brand-title {
+  font-weight: 500;
+  letter-spacing: 0.06em;
+}
+
+:root[data-skin="heytea"] .heytea-chip {
+  background: transparent;
+  border-color: rgba(112, 92, 70, 0.24);
+  color: #52483E;
+  min-height: 44px;
+  padding: 0 12px;
+  font-size: 13px;
+}
+
+:root[data-skin="heytea"] .heytea-plus {
+  width: 44px;
+  height: 44px;
+  background: #EFE5D3;
+  color: #2B2520;
+  border: 1px solid rgba(112, 92, 70, 0.22);
+}
+
+:root[data-skin="heytea"] .gate-art {
+  width: 176px;
+  height: 112px;
+}

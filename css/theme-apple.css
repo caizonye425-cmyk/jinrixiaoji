@@ -1,0 +1,71 @@
+/* 皮肤 1：苹果极简石墨灰（对标《练记》石墨灰认可样例，零大面积绿色） */
+:root[data-skin="apple"] {
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+  --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", sans-serif;
+  --title-tracking: -0.025em;
+
+  --bg-page: #F4F5F7;
+  --surface-card: #FFFFFF;
+  --surface-muted: #ECEEF2;
+  --pill-bg: #EDEEF2;
+
+  --text-primary: #14171D;
+  --text-secondary: #515660;
+  --text-muted: #7C828E;
+  --accent-strong: #2C3038;
+  --accent-text: #2C3038;
+
+  --border-subtle: rgba(20, 23, 29, 0.07);
+  --border-strong: rgba(20, 23, 29, 0.14);
+
+  /* 石墨灰主卡（练记基准 #2C3038） */
+  --hero-bg: radial-gradient(circle at 16% 12%, #3B404B 0%, #2C3038 56%, #23262D 100%);
+  --hero-text: #FFFFFF;
+  --hero-subtext: rgba(255, 255, 255, 0.68);
+  --hero-border: rgba(255, 255, 255, 0.08);
+  --hero-pill-bg: rgba(255, 255, 255, 0.12);
+  --hero-pill-text: #F4F5F7;
+  --hero-ring-backdrop: rgba(20, 23, 29, 0.45);
+  --hero-ring-track: rgba(255, 255, 255, 0.18);
+  --hero-ring-fill: #F5F6F8;
+  --hero-ring-text-color: #FFFFFF;
+  --hero-shadow: 0 12px 28px rgba(20, 23, 29, 0.16);
+
+  /* 按钮与勾选（绿色仅限小勾选圆点状态提示） */
+  --btn-primary-bg: #181A1F;
+  --btn-primary-text: #FFFFFF;
+  --btn-primary-shadow: 0 6px 14px rgba(20, 23, 29, 0.14);
+  --check-border: #B8BDC7;
+  --check-done-bg: #22C55E;
+
+  /* 控件与热力图（纯石墨灰阶，零大绿底） */
+  --seg-bg: #E9EBF0;
+  --seg-active-bg: #FFFFFF;
+  --seg-active-text: #14171D;
+  --seg-active-shadow: 0 2px 8px rgba(20, 23, 29, 0.08);
+
+  --heat-0: #EFF1F5;
+  --heat-1: #D4D8E0;
+  --heat-2: #8A919E;
+  --heat-2-text: #FFFFFF;
+  --heat-3: #2C3038;
+  --heat-3-text: #FFFFFF;
+
+  --radius-card: 20px;
+  --radius-hero: 24px;
+  --radius-btn: 14px;
+  --radius-seg: 16px;
+  --shadow-card: 0 2px 10px rgba(20, 23, 29, 0.035);
+  --sticker-shadow: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.28));
+
+  /* 练记 Liquid Glass 玻璃底栏（细上沿高光 + 暖灰透底） */
+  --nav-bg: linear-gradient(180deg, rgba(255, 255, 255, 0.86) 0%, rgba(244, 245, 247, 0.78) 100%);
+  --nav-border: 1px solid rgba(255, 255, 255, 0.92);
+  --nav-shadow: 0 10px 30px rgba(20, 23, 29, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+  --nav-radius: 30px;
+  --nav-pill-radius: 24px;
+  --nav-text: #6E737D;
+  --nav-active-bg: rgba(255, 255, 255, 0.96);
+  --nav-active-text: #14171D;
+  --nav-active-shadow: 0 2px 10px rgba(20, 23, 29, 0.09), inset 0 1px 0 #FFFFFF;
+}

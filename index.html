@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#F4F5F7" />
+  <title>今日小记 · 三皮肤总预览工作台</title>
+  <link rel="icon" type="image/png" href="assets/icons/icon-apple-192.png" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      max-width: 100%;
+      overflow-x: hidden;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: #ECEEF2;
+      color: #14171D;
+    }
+    .studio-top {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(20, 23, 29, 0.08);
+      padding: 10px 14px;
+    }
+    .studio-top-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .studio-brand {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .studio-brand h1 {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 700;
+    }
+    .studio-tag {
+      font-size: 12px;
+      color: #515660;
+      background: #EEF0F4;
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+    .skin-switcher {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .skin-btn {
+      min-height: 44px;
+      padding: 0 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(20, 23, 29, 0.14);
+      background: #FFFFFF;
+      color: #3A3F49;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .skin-btn.is-active {
+      background: #181A1F;
+      color: #FFFFFF;
+      border-color: #181A1F;
+    }
+    .studio-body {
+      max-width: 1120px;
+      margin: 18px auto 28px;
+      padding: 0 14px;
+      display: grid;
+      grid-template-columns: 390px 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+    .phone-frame {
+      width: 390px;
+      height: 800px;
+      background: #FFFFFF;
+      border-radius: 36px;
+      border: 6px solid #1C1F26;
+      box-shadow: 0 24px 60px rgba(20, 23, 29, 0.18);
+      overflow: hidden;
+    }
+    .phone-frame iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      display: block;
+    }
+    .info-panel {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .panel-card {
+      background: #FFFFFF;
+      border-radius: 20px;
+      padding: 18px;
+      border: 1px solid rgba(20, 23, 29, 0.08);
+    }
+    .panel-card h2 {
+      margin: 0 0 8px;
+      font-size: 16px;
+    }
+    .panel-card p {
+      margin: 0 0 12px;
+      font-size: 14px;
+      color: #515660;
+      line-height: 1.6;
+    }
+    .entry-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+    .entry-box {
+      padding: 12px;
+      border-radius: 14px;
+      background: #F6F7F9;
+      border: 1px solid rgba(20, 23, 29, 0.07);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .entry-box strong { font-size: 14px; }
+    .entry-meta { font-size: 12px; color: #6E737D; }
+    .entry-links { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+    .mini-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 36px;
+      padding: 0 10px;
+      border-radius: 10px;
+      font-size: 12px;
+      font-weight: 600;
+      text-decoration: none;
+      background: #181A1F;
+      color: #FFFFFF;
+    }
+    .mini-link.outline {
+      background: #FFFFFF;
+      color: #181A1F;
+      border: 1px solid rgba(20, 23, 29, 0.16);
+    }
+    .feature-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .feature-tags span {
+      font-size: 13px;
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: #F2F4F7;
+      color: #2C3038;
+    }
+    @media (max-width: 860px) {
+      .studio-body {
+        grid-template-columns: 1fr;
+        margin: 0;
+        padding: 0;
+        gap: 0;
+      }
+      .phone-frame {
+        width: 100%;
+        height: calc(100dvh - 110px);
+        border: none;
+        border-radius: 0;
+        box-shadow: none;
+      }
+      .info-panel {
+        padding: 14px;
+      }
+      .entry-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="studio-top">
+    <div class="studio-top-inner">
+      <div class="studio-brand">
+        <h1 id="studio-app-name">今日小记</h1>
+        <span class="studio-tag">三皮肤横评工作台</span>
+      </div>
+      <div class="skin-switcher" role="tablist">
+        <button type="button" class="skin-btn is-active" data-skin-url="apple.html">苹果极简 · 石墨灰</button>
+        <button type="button" class="skin-btn" data-skin-url="heytea.html?preview=1">喜茶风 · 手绘纸感</button>
+        <button type="button" class="skin-btn" data-skin-url="retro.html?preview=1">复古甜美 · 奶油梅红</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="studio-body">
+    <div class="phone-frame">
+      <iframe id="preview-frame" src="apple.html" title="皮肤实时手机预览"></iframe>
+    </div>
+
+    <aside class="info-panel">
+      <div class="panel-card">
+        <h2>独立售卖入口与测试口令</h2>
+        <p>三套皮肤共用 1 套纯本地离线功能内核（IndexedDB + localStorage），各自独立 HTML 入口与 PWA 桌面图标，可直接部署 GitHub Pages 对应不同商品卡。</p>
+        <div class="entry-grid">
+          <div class="entry-box">
+            <strong>1. 苹果极简（石墨灰）</strong>
+            <div class="entry-meta">免口令直进 · 引流免费 / ¥0.99</div>
+            <div class="entry-links">
+              <a class="mini-link" href="apple.html" target="_blank">独立打开</a>
+            </div>
+          </div>
+          <div class="entry-box">
+            <strong>2. 喜茶风手绘</strong>
+            <div class="entry-meta">测试口令：<code>HEYTEA</code> · ¥3.99</div>
+            <div class="entry-links">
+              <a class="mini-link" href="heytea.html?preview=1" target="_blank">免密预览</a>
+              <a class="mini-link outline" href="heytea.html" target="_blank">测口令页</a>
+            </div>
+          </div>
+          <div class="entry-box">
+            <strong>3. 复古甜美</strong>
+            <div class="entry-meta">测试口令：<code>SWEET9</code> · ¥3.99</div>
+            <div class="entry-links">
+              <a class="mini-link" href="retro.html?preview=1" target="_blank">免密预览</a>
+              <a class="mini-link outline" href="retro.html" target="_blank">测口令页</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel-card">
+        <h2>已内置 9 大核心模块 + 防售后能力</h2>
+        <div class="feature-tags">
+          <span>今日分组打卡 + 月热力</span>
+          <span>专注番茄钟 + 提示音</span>
+          <span>记账统计 + CSV 导出</span>
+          <span>美食日记 + 7天热量图</span>
+          <span>私密日记 + 4位独立锁</span>
+          <span>自由手账画布 + 模拟小票</span>
+          <span>计划步骤拆解与排序</span>
+          <span>倒数日 + .ics 系统日历提醒</span>
+          <span>JSON 全量备份 + 3步上桌面指南</span>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <script src="js/config.js"></script>
+  <script>
+    if (window.APP_CONFIG && window.APP_CONFIG.name) {
+      document.getElementById("studio-app-name").textContent = window.APP_CONFIG.name;
+      document.title = window.APP_CONFIG.name + " · 三皮肤总预览工作台";
+    }
+    const frame = document.getElementById("preview-frame");
+    document.querySelectorAll(".skin-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".skin-btn").forEach((b) => b.classList.remove("is-active"));
+        btn.classList.add("is-active");
+        frame.src = btn.dataset.skinUrl;
+      });
+    });
+  </script>
+</body>
+</html>
