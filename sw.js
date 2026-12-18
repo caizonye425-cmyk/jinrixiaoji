@@ -1,4 +1,4 @@
-const CACHE_NAME = "jinrixiaoji-v2";
+const CACHE_NAME = "jinrixiaoji-v3";
 const PRECACHE_ASSETS = [
   "./",
   "./index.html",

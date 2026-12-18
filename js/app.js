@@ -212,7 +212,7 @@
         <div class="app-shell">
           <main class="app-main" id="app-main">${this.skinId === "retro" ? `<div class="folio" aria-hidden="true"><i>Sweet Journal</i><b></b>NO. 0${["today","ledger","notes","canvas","archive"].indexOf(this.tab)+1}</div>` : ""}${mainHtml}</main>
           ${this.renderBottomNav()}
-          ${this.modalHtml ? `<div class="modal-backdrop" data-action="close-modal"><div class="modal-sheet" onclick="event.stopPropagation()">${this.modalHtml}</div></div>` : ""}
+          ${this.modalHtml ? `<div class="modal-backdrop" data-action="close-modal-backdrop"><div class="modal-sheet" role="dialog" aria-modal="true"><button type="button" class="modal-close-btn" data-action="close-modal" aria-label="关闭弹窗">&times;</button>${this.modalHtml}</div></div>` : ""}
         </div>
       `;
     }
@@ -1420,6 +1420,9 @@
     }
 
     closeModal() {
+      if (document.activeElement && typeof document.activeElement.blur === "function") {
+        document.activeElement.blur();
+      }
       this.modalHtml = null;
       this.render();
     }
@@ -1445,7 +1448,8 @@
             <input type="text" name="note" value="${habit ? esc(habit.note || "") : ""}" placeholder="例如：手机调成静音" />
           </label>
           <div class="modal-actions">
-            ${habit ? `<button type="button" class="btn-danger" data-action="delete-habit" data-id="${esc(habit.id)}">删除</button>` : `<button type="button" class="btn-secondary" data-action="close-modal">取消</button>`}
+            ${habit ? `<button type="button" class="btn-danger" data-action="delete-habit" data-id="${esc(habit.id)}">删除</button>` : ""}
+            <button type="button" class="btn-secondary" data-action="close-modal">取消</button>
             <button type="submit" class="btn-primary flex-1">保存习惯</button>
           </div>
         </form>
@@ -1627,7 +1631,8 @@
             <input type="password" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" name="pin" placeholder="例如：1234" required />
           </label>
           <div class="modal-actions">
-            ${hasPin ? `<button type="button" class="btn-danger" data-action="clear-pin" data-target="${target}">关闭密码锁</button>` : `<button type="button" class="btn-secondary" data-action="close-modal">取消</button>`}
+            ${hasPin ? `<button type="button" class="btn-danger" data-action="clear-pin" data-target="${target}">关闭密码锁</button>` : ""}
+            <button type="button" class="btn-secondary" data-action="close-modal">取消</button>
             <button type="submit" class="btn-primary flex-1">保存密码</button>
           </div>
         </form>
@@ -1813,6 +1818,10 @@
         }
         if (action === "close-modal") {
           this.closeModal();
+          return;
+        }
+        if (action === "close-modal-backdrop") {
+          if (e.target === target) this.closeModal();
           return;
         }
 
@@ -2227,6 +2236,12 @@
           this.archiveType = target.dataset.type;
           this.render();
           return;
+        }
+      });
+
+      window.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && this.modalHtml) {
+          this.closeModal();
         }
       });
 
