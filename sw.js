@@ -66,7 +66,7 @@ self.addEventListener("activate", (event) => {
 self.addEventListener("fetch", (event) => {
   if (event.request.method !== "GET") return;
   event.respondWith(
-    caches.match(event.request, { ignoreSearch: true }).then((cached) => {
+    caches.match(event.request, { cacheName: CACHE_NAME, ignoreSearch: true }).then((cached) => {
       if (cached) return cached;
       return fetch(event.request).then((resp) => {
         if (resp && resp.status === 200 && resp.type === "basic") {

@@ -2386,7 +2386,9 @@
             await window.LocalStore.markSkinUnlocked(this.skinId);
             this.skinUnlocked = true;
             this.render();
-            this.toast(`解锁成功 · 欢迎使用${this.skin.label}版`);
+            this.toast(["bear", "crayon"].includes(this.skinId)
+              ? `${this.skin.label}已解锁`
+              : `解锁成功 · 欢迎使用${this.skin.label}版`);
           } else {
             const err = document.getElementById("gate-error");
             if (err) err.textContent = `口令不正确，请核对 ${this.skin.passcode.length} 位口令后重试`;
