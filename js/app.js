@@ -220,23 +220,23 @@
     renderPasscodeGate() {
       const gateArtHtml = this.skinId === "retro"
         ? `<div class="seal-band"><img class="gate-art" src="assets/stickers/retro-ribbon.png" alt="" /></div>`
-        : `<img class="gate-art" src="${this.skin.gateImg || this.skin.heroImg}" alt="${esc(this.skin.heroAlt)}" />`;
+        : `<img class="gate-art" src="${this.skin.gateImg || this.skin.heroImg}" alt="${esc(this.skin.gateAlt || this.skin.heroAlt)}" />`;
       const gateEyebrow = this.skinId === "bear"
-        ? "Honey Bear · 焦糖治愈小熊"
+        ? "Rilakkuma · 轻松熊"
         : this.skinId === "crayon"
-          ? "Crayon Days · 手绘蜡笔童趣"
+          ? "Crayon Shin-chan · 蜡笔小新"
           : `${esc(CFG.name)} · ${esc(this.skin.label)}版`;
       const gateTitle = this.skinId === "retro"
         ? "开启我的甜美手账"
         : this.skinId === "bear"
-          ? "开启小熊治愈日常"
+          ? "慢悠悠，记一笔"
           : this.skinId === "crayon"
-            ? "翻开今天的小绘本"
+            ? "春日部，开工啦！"
             : "输入专属口令解锁";
       const gateDesc = this.skinId === "retro"
         ? "首次打开需要口令。打卡和手账保存在这台设备上，换机前请先备份。"
         : (this.skinId === "bear" || this.skinId === "crayon")
-          ? "一次验证后本机永久免输，所有打卡与手账数据均离线保存在你的设备本地。"
+          ? "首次打开请输入口令。记录保存在本机，换设备前记得导出备份。"
           : "一次验证后本机永久免输，所有打卡与手账数据均离线保存在你的设备本地。";
       const gatePlaceholder = (this.skinId === "bear" || this.skinId === "crayon")
         ? "请输入专属皮肤口令"
@@ -244,7 +244,7 @@
       const gateHint = this.skinId === "retro"
         ? "口令随购买提供，字母不分大小写"
         : (this.skinId === "bear" || this.skinId === "crayon")
-          ? "提示：输入购买后获取的专属口令（不区分大小写）"
+          ? "口令随购买提供，字母不分大小写"
           : "提示：输入购买后获取的 6 位口令（不区分大小写）";
       return `
         <div class="gate-screen">
@@ -417,16 +417,16 @@
         `;
       }
 
-      // 焦糖治愈小熊 · Honey Bear 专属暖奶油手账页眉与趴趴小熊主卡
+      // 轻松熊 · Rilakkuma 专属暖奶油手账页眉与松饼野餐主卡
       if (this.skinId === "bear") {
         return `
           <header class="compact-header bear-header">
             <div class="bear-brand-wrap">
               <div class="bear-brand-row">
                 <h1 class="brand-title">${esc(CFG.name)}</h1>
-                <span class="bear-en-tag">Honey Bear</span>
+                <span class="bear-en-tag">轻松熊</span>
               </div>
-              <span class="bear-date-sub">${esc(formatCNDate(today))} · 慢悠悠记今天</span>
+              <span class="bear-date-sub">${esc(formatCNDate(today))} · 蜂蜜松饼日记</span>
             </div>
             <div class="header-actions">
               <button type="button" class="btn-chip" data-action="open-add-expense">+ 记一笔</button>
@@ -436,7 +436,7 @@
 
           <section class="hero-card bear-hero-card">
             <div class="bear-hero-left">
-              <div class="bear-hero-kicker"><span class="bear-hero-dot"></span>今日小熊打卡</div>
+              <div class="bear-hero-kicker"><span class="bear-hero-dot"></span>慢悠悠打卡</div>
               <div class="bear-hero-metrics">
                 <span class="bear-hero-num">${doneCount}</span>
                 <span class="bear-hero-slash">/ ${totalHabits} 项 · ${pct}%</span>
@@ -457,16 +457,16 @@
         `;
       }
 
-      // 手绘蜡笔童趣 · Crayon Days 专属绘本涂鸦页眉与小白狗小恐龙主卡
+      // 蜡笔小新 · Crayon Shin-chan 专属绘本涂鸦页眉与小新和小白主卡
       if (this.skinId === "crayon") {
         return `
           <header class="compact-header crayon-header">
             <div class="crayon-brand-wrap">
               <div class="crayon-brand-row">
                 <h1 class="brand-title">${esc(CFG.name)}</h1>
-                <span class="crayon-badge">Crayon Days</span>
+                <span class="crayon-badge">蜡笔小新</span>
               </div>
-              <span class="crayon-date-sub">${esc(formatCNDate(today))} · 今日份小绘本</span>
+              <span class="crayon-date-sub">${esc(formatCNDate(today))} · 春日部手账</span>
             </div>
             <div class="header-actions">
               <button type="button" class="btn-chip" data-action="open-add-expense">+ 记一笔</button>
@@ -476,7 +476,7 @@
 
           <section class="hero-card crayon-hero-card">
             <div class="crayon-hero-left">
-              <div class="crayon-hero-kicker">★ 今日涂鸦打卡</div>
+              <div class="crayon-hero-kicker">★ 春日部日常</div>
               <div class="crayon-hero-metrics">
                 <span class="crayon-hero-num">${doneCount}</span>
                 <span class="crayon-hero-slash">/ ${totalHabits} 项 · ${pct}%</span>
@@ -1361,7 +1361,7 @@
           </div>
           <div class="backup-btn-row">
             <button type="button" class="btn-primary flex-1" data-action="export-json">
-              ${ICONS.download} <span>一键导出备份 (JSON)</span>
+              ${ICONS.download} <span>${["bear","crayon"].includes(this.skinId) ? "导出备份 (JSON)" : "一键导出备份 (JSON)"}</span>
             </button>
             <label class="btn-secondary flex-1 file-btn-label">
               ${ICONS.upload} <span>一键导入恢复</span>
@@ -1482,20 +1482,20 @@
         },
         {
           id: "bear",
-          name: "焦糖治愈小熊 Honey Bear",
-          desc: "暖奶油焦糖 · 蜂蜜松饼小熊",
+          name: "轻松熊 Rilakkuma",
+          desc: "蜂蜜格纸 · 慢悠悠打卡",
           href: "./bear.html",
           icon: "./assets/icons/icon-bear-192.png",
-          swatch: "#FBF6EE",
+          swatch: "#FCF6EC",
           free: false
         },
         {
           id: "crayon",
-          name: "手绘蜡笔童趣 Crayon Days",
-          desc: "奶黄绘本纸 · 小白狗与小恐龙",
+          name: "蜡笔小新",
+          desc: "春日部日常 · 小新和小白",
           href: "./crayon.html",
           icon: "./assets/icons/icon-crayon-192.png",
-          swatch: "#FFFBF0",
+          swatch: "#FFFDF3",
           free: false
         }
       ];
@@ -2389,7 +2389,7 @@
             this.toast(`解锁成功 · 欢迎使用${this.skin.label}版`);
           } else {
             const err = document.getElementById("gate-error");
-            if (err) err.textContent = "口令不正确，请核对 6 位口令后重试";
+            if (err) err.textContent = `口令不正确，请核对 ${this.skin.passcode.length} 位口令后重试`;
           }
           return;
         }

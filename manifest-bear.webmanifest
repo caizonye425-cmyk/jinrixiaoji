@@ -1,15 +1,27 @@
 {
-  "name": "今日小记 · 焦糖治愈小熊 Honey Bear",
-  "short_name": "今日小记",
-  "description": "离线纯本地暖奶油焦糖小熊治愈风全能打卡、番茄专注、记账与自由手账",
+  "name": "今日小记 · 轻松熊 Rilakkuma",
+  "short_name": "今日小记 · 轻松熊",
+  "description": "慢悠悠打卡，和轻松熊一起记下每一天。9 合 1 无广离线手账，支持专注、记账和备份。",
   "start_url": "./bear.html",
   "display": "standalone",
-  "background_color": "#FBF6EE",
-  "theme_color": "#FBF6EE",
+  "background_color": "#FCF6EC",
+  "theme_color": "#FCF6EC",
   "orientation": "portrait",
   "icons": [
-    { "src": "assets/icons/icon-bear-180.png", "sizes": "180x180", "type": "image/png" },
-    { "src": "assets/icons/icon-bear-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "assets/icons/icon-bear-512.png", "sizes": "512x512", "type": "image/png" }
+    {
+      "src": "assets/icons/icon-bear-180.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icons/icon-bear-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icons/icon-bear-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
   ]
 }

@@ -1,54 +1,54 @@
-/* 皮肤 5：手绘蜡笔童趣 · Crayon Days（浅奶黄绘本纸 + 2px 暖炭黑描边 + 番茄红/奶油黄/天蓝，零大面积绿底） */
+/* 皮肤 5：蜡笔小新 · Crayon Shin-chan（浅奶黄绘本纸 + 2px 暖炭黑描边 + 番茄红/奶油黄/天蓝，零大面积绿底） */
 :root[data-skin="crayon"] {
   --font-sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", -apple-system, sans-serif;
   --font-display: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
   --title-tracking: -0.01em;
 
-  --bg-page: #FFFBF0;
+  --bg-page: #FFFDF3;
   --surface-card: #FFFFFF;
   --surface-muted: #FAF2DC;
   --pill-bg: #FFF1BD;
 
-  --text-primary: #2F2A26;
+  --text-primary: #2B2623;
   --text-secondary: #5B524A;
-  --text-muted: #8B8177;
-  --accent-strong: #E25546;
+  --text-muted: #766A63;
+  --accent-strong: #E5483F;
   --accent-text: #D14233;
 
   --border-subtle: rgba(47, 42, 38, 0.16);
-  --border-strong: #2F2A26;
+  --border-strong: #2B2623;
 
   /* 记账 / 绘本主卡 */
   --hero-bg: #FFFFFF;
-  --hero-text: #2F2A26;
+  --hero-text: #2B2623;
   --hero-subtext: #665C53;
-  --hero-border: #2F2A26;
+  --hero-border: #2B2623;
   --hero-pill-bg: #FFF1BD;
-  --hero-pill-text: #2F2A26;
-  --hero-ring-backdrop: #FFFBF0;
+  --hero-pill-text: #2B2623;
+  --hero-ring-backdrop: #FFFDF3;
   --hero-ring-track: #F6E9C8;
-  --hero-ring-fill: #E25546;
-  --hero-ring-text-color: #2F2A26;
-  --hero-shadow: 4px 4px 0 #FFD166;
+  --hero-ring-fill: #E5483F;
+  --hero-ring-text-color: #2B2623;
+  --hero-shadow: 4px 4px 0 #FFD24C;
 
   /* 番茄红主强调按钮 + 暖炭黑蜡笔边线 */
-  --btn-primary-bg: #E25546;
+  --btn-primary-bg: #E5483F;
   --btn-primary-text: #FFFFFF;
-  --btn-primary-shadow: 0 3px 0 #2F2A26;
-  --check-border: #2F2A26;
-  --check-done-bg: #E25546;
+  --btn-primary-shadow: 0 3px 0 #2B2623;
+  --check-border: #2B2623;
+  --check-done-bg: #E5483F;
 
   /* 绘本分栏与热力图（奶油黄 -> 天蓝 -> 番茄红，绝不用大绿底） */
   --seg-bg: #FFF5D8;
-  --seg-active-bg: #FFD166;
-  --seg-active-text: #2F2A26;
-  --seg-active-shadow: 0 2px 0 #2F2A26;
+  --seg-active-bg: #FFD24C;
+  --seg-active-text: #2B2623;
+  --seg-active-shadow: 0 2px 0 #2B2623;
 
   --heat-0: #FAF2DC;
   --heat-1: #FFE28A;
-  --heat-2: #5CA4D6;
-  --heat-2-text: #FFFFFF;
-  --heat-3: #E25546;
+  --heat-2: #4DA6DE;
+  --heat-2-text: #2B2623;
+  --heat-3: #E5483F;
   --heat-3-text: #FFFFFF;
 
   --radius-card: 18px;
@@ -60,323 +60,86 @@
 
   /* 绘本手绘描边底栏 */
   --nav-bg: #FFFFFF;
-  --nav-border: 2px solid #2F2A26;
+  --nav-border: 2px solid #2B2623;
   --nav-shadow: 0 5px 0 rgba(47, 42, 38, 0.15);
   --nav-radius: 24px;
   --nav-pill-radius: 16px;
   --nav-text: #6B6158;
-  --nav-active-bg: #E25546;
+  --nav-active-bg: #E5483F;
   --nav-active-text: #FFFFFF;
-  --nav-active-shadow: 0 2px 0 #2F2A26;
+  --nav-active-shadow: 0 2px 0 #2B2623;
 }
 
-:root[data-skin="crayon"] body {
-  background-image:
-    radial-gradient(rgba(92, 164, 214, 0.11) 1.5px, transparent 1.5px),
-    radial-gradient(rgba(226, 85, 70, 0.08) 1.5px, transparent 1.5px);
-  background-size: 28px 28px;
-  background-position: 0 0, 14px 14px;
-}
 
-/* 绘本卡片统一 2px 暖炭黑柔和描边 + 轻量偏移色块阴影 */
-:root[data-skin="crayon"] .card {
-  background: #FFFFFF;
-  border: 2px solid #2F2A26;
-  box-shadow: 3px 3px 0 #F4DF9B;
-}
+:root[data-skin="crayon"] body { background-image: radial-gradient(#4da6de38 1.3px,transparent 1.6px);
+  background-size:21px 21px; }
+:root[data-skin="crayon"] .crayon-brand-row { display:flex; align-items:center; gap:8px }
+:root[data-skin="crayon"] .crayon-date-sub { display:block; font-size:12px; margin-top:3px; color:var(--text-secondary) }
+:root[data-skin="crayon"] .crayon-badge,
+:root[data-skin="crayon"] .gate-eyebrow { display:inline-block; padding:3px 9px; font-size:12px; font-weight:800; border-radius:20px; letter-spacing:.04em; color:var(--text-primary); background:#ffd24c }
+:root[data-skin="crayon"] .crayon-hero-card { gap:6px; margin-bottom:14px; position:relative; padding:15px 10px 15px 16px }
+:root[data-skin="crayon"] .crayon-hero-left { position:relative; flex:1; min-width:0; }
+:root[data-skin="crayon"] .crayon-hero-kicker { display:inline-flex; align-items:center; gap:6px; font-weight:bold; font-size:14px }
+:root[data-skin="crayon"] .crayon-hero-metrics { display:flex; align-items:baseline; gap:6px; margin:3px 0 7px; font-weight:800 }
+:root[data-skin="crayon"] .crayon-hero-num { font-size:40px; line-height:1; }
+:root[data-skin="crayon"] .crayon-hero-slash { font-size:14px; color:var(--text-secondary) }
+:root[data-skin="crayon"] .crayon-bar-track { background:var(--hero-ring-track); height:10px; overflow:hidden; border-radius:20px; margin-bottom:9px }
+:root[data-skin="crayon"] .crayon-bar-fill { height:100%; border-radius:inherit; transition:width .3s ease }
+:root[data-skin="crayon"] .crayon-hero-pills { display:flex; flex-wrap:wrap; gap:4px }
+:root[data-skin="crayon"] .crayon-hero-pill { font-size:12px; font-weight:bold; padding:2px 5px; border-radius:10px; white-space:nowrap }
+:root[data-skin="crayon"] .crayon-hero-art { flex:none; width:49%; position:relative }
+:root[data-skin="crayon"] .crayon-hero-img { display:block; width:100%; object-fit:contain; filter:drop-shadow(0 3px 1px #69381714) }
+:root[data-skin="crayon"] .habit-row:not(:last-child) {border-bottom-style:dashed}
+:root[data-skin="crayon"] .section-head .section-title { position:relative; isolation:isolate; }
+:root[data-skin="crayon"] .section-head .section-title::after { content:"";position:absolute;inset:auto -3px 1px;height:8px;transform:rotate(-3deg);background:#ffd24c;border-radius:5px;z-index:-1 }
+:root[data-skin="crayon"] .section-meta { color:var(--text-secondary);font-weight:700 }
+:root[data-skin="crayon"] .gate-card {position:relative;padding:27px 24px;}
+:root[data-skin="crayon"] .gate-art {display:block;width:clamp(132px,23vh,192px);height:auto;margin:0 auto 15px}
+:root[data-skin="crayon"] .gate-eyebrow {margin-bottom:10px;padding:4px 14px}
+:root[data-skin="crayon"] .gate-input {background:var(--bg-page);border:2px solid var(--border-strong);border-radius:16px}
+:root[data-skin="crayon"] .gate-input:focus {border-color:var(--accent-strong)}
+:root[data-skin="crayon"] .gate-hint {font-size:12px}
+:root[data-skin="crayon"] .bottom-nav {background:linear-gradient(transparent,var(--bg-page) 23%)}
+:root[data-skin="crayon"] .backup-btn-row > * {padding-inline:5px;gap:4px;min-width:0;white-space:normal}
+:root[data-skin="crayon"] .backup-btn-row .btn-primary {flex:1.34}
+:root[data-skin="crayon"] .skin-switch-link {flex-shrink:0}
 
-:root[data-skin="crayon"] .hero-card {
-  border: 2px solid #2F2A26;
-  box-shadow: 4px 4px 0 #FFD166;
-}
+:root[data-skin="crayon"] .card,
+:root[data-skin="crayon"] .btn-primary,
+:root[data-skin="crayon"] .btn-secondary,
+:root[data-skin="crayon"] .btn-chip,
+:root[data-skin="crayon"] .btn-icon-solid,
+:root[data-skin="crayon"] .crayon-badge,
+:root[data-skin="crayon"] .gate-card,
+:root[data-skin="crayon"] .gate-eyebrow,
+:root[data-skin="crayon"] .sub-tabs,
+:root[data-skin="crayon"] .nav-item.is-active {border:2px solid #2b2623}
+:root[data-skin="crayon"] .card {box-shadow:3px 3px #ffd24c}
+:root[data-skin="crayon"] .crayon-badge,
+:root[data-skin="crayon"] .gate-eyebrow {transform:rotate(-3deg);box-shadow:2px 2px #2b2623}
+:root[data-skin="crayon"] .btn-chip,
+:root[data-skin="crayon"] .gate-eyebrow {background:#d9f1ff;color:#2b2623;box-shadow:2px 2px #4da6de}
+:root[data-skin="crayon"] .btn-primary,
+:root[data-skin="crayon"] .btn-icon-solid {box-shadow:2px 3px #2b2623}
+:root[data-skin="crayon"] .crayon-hero-card {background:radial-gradient(#fff3c5 48%,transparent 49%) right center/50% 125% no-repeat,#fff; border:2.5px solid #2b2623; border-radius:27px 19px 25px 17px / 20px 24px 17px 22px; box-shadow:4px 4px #4da6de}
+:root[data-skin="crayon"] .crayon-hero-kicker {color:#cb342f}
+:root[data-skin="crayon"] .crayon-hero-num {color:#e5483f}
+:root[data-skin="crayon"] .crayon-bar-track {height:12px;border:2px solid #2b2623}
+:root[data-skin="crayon"] .crayon-bar-fill {background:#ffd24c}
+:root[data-skin="crayon"] .crayon-hero-pill {background:#d9f1ff;border:1px solid #2b2623}
+:root[data-skin="crayon"] .crayon-hero-pill.is-yellow {background:#ffe0ed}
+:root[data-skin="crayon"] .sub-tabs {background:white;box-shadow:3px 3px #f28bb2}
+:root[data-skin="crayon"] .sub-tab-btn.is-active {border:2px solid #2b2623}
+:root[data-skin="crayon"] .check-circle {border-radius:8px 10px 7px 9px}
+:root[data-skin="crayon"] .habit-row.is-done .check-circle {border-color:#2b2623;transform:rotate(-5deg);box-shadow:1px 1px #2b2623}
+:root[data-skin="crayon"] .habit-row.is-done .habit-title {color:#766a63;text-decoration-color:#e5483f}
+:root[data-skin="crayon"] .gate-card {background:#fff;box-shadow:6px 6px #ffd24c;border-radius:28px 19px 25px 17px}
+:root[data-skin="crayon"] .gate-card::after {position:absolute;content:"";width:94px;height:26px;top:-14px;left:calc(50% - 47px);transform:rotate(4deg);border:2px solid #2b2623;background:repeating-linear-gradient(115deg,#ffd24c 0 10px,#fff7d2 10px 16px)}
+:root[data-skin="crayon"] .gate-title {font-weight:900}
 
-:root[data-skin="crayon"] .btn-primary {
-  border: 2px solid #2F2A26;
-  box-shadow: 2px 3px 0 #2F2A26;
-}
-
-:root[data-skin="crayon"] .btn-secondary {
-  background: #FFFFFF;
-  border: 2px solid #2F2A26;
-  box-shadow: 2px 2px 0 #F4DF9B;
-}
-
-:root[data-skin="crayon"] .btn-chip {
-  background: #E9F4FC;
-  color: #2F2A26;
-  border: 2px solid #2F2A26;
-  box-shadow: 2px 2px 0 #5CA4D6;
-  font-weight: 700;
-}
-
-:root[data-skin="crayon"] .btn-icon-solid {
-  background: #E25546;
-  color: #FFFFFF;
-  border: 2px solid #2F2A26;
-  box-shadow: 2px 2px 0 #2F2A26;
-}
-
-/* 顶部童趣绘本页眉 */
-:root[data-skin="crayon"] .crayon-header {
-  margin-bottom: 10px;
-}
-
-:root[data-skin="crayon"] .crayon-brand-wrap {
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-  min-width: 0;
-}
-
-:root[data-skin="crayon"] .crayon-brand-row {
-  display: flex;
-  align-items: center;
-  gap: 7px;
-}
-
-:root[data-skin="crayon"] .crayon-badge {
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 0.04em;
-  color: #2F2A26;
-  background: #FFD166;
-  border: 1.5px solid #2F2A26;
-  padding: 1px 8px;
-  border-radius: 999px;
-  transform: rotate(-2deg);
-}
-
-:root[data-skin="crayon"] .crayon-date-sub {
-  font-size: 12px;
-  font-weight: 600;
-  color: #6E6359;
-}
-
-/* 手绘蜡笔专属今日 Hero 卡片 */
-:root[data-skin="crayon"] .crayon-hero-card {
-  position: relative;
-  padding: 15px 12px 15px 16px;
-  margin-bottom: 12px;
-  gap: 6px;
-  background: #FFFFFF;
-  border: 2px solid #2F2A26;
-  border-radius: 22px;
-  box-shadow: 4px 4px 0 #FFD166;
-}
-
-:root[data-skin="crayon"] .crayon-hero-left {
-  flex: 1;
-  min-width: 0;
-  position: relative;
-  z-index: 2;
-}
-
-:root[data-skin="crayon"] .crayon-hero-kicker {
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
-  font-size: 12px;
-  font-weight: 800;
-  color: #E25546;
-  margin-bottom: 3px;
-}
-
-:root[data-skin="crayon"] .crayon-hero-metrics {
-  display: flex;
-  align-items: baseline;
-  gap: 6px;
-  margin-bottom: 8px;
-}
-
-:root[data-skin="crayon"] .crayon-hero-num {
-  font-size: 38px;
-  font-weight: 900;
-  line-height: 1;
-  color: #2F2A26;
-  letter-spacing: -0.03em;
-}
-
-:root[data-skin="crayon"] .crayon-hero-slash {
-  font-size: 13px;
-  font-weight: 700;
-  color: #6B6158;
-}
-
-:root[data-skin="crayon"] .crayon-bar-track {
-  width: 100%;
-  max-width: 158px;
-  height: 11px;
-  border-radius: 999px;
-  background: #FFF4CC;
-  border: 1.5px solid #2F2A26;
-  overflow: hidden;
-  margin-bottom: 9px;
-}
-
-:root[data-skin="crayon"] .crayon-bar-fill {
-  height: 100%;
-  border-radius: 999px;
-  background: linear-gradient(90deg, #E25546 0%, #F27457 100%);
-  transition: width 0.35s ease;
-}
-
-:root[data-skin="crayon"] .crayon-hero-pills {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 5px;
-}
-
-:root[data-skin="crayon"] .crayon-hero-pill {
-  font-size: 12px;
-  font-weight: 700;
-  color: #2F2A26;
-  padding: 2px 8px;
-  border-radius: 999px;
-  border: 1.5px solid #2F2A26;
-  white-space: nowrap;
-}
-
-:root[data-skin="crayon"] .crayon-hero-pill.is-blue {
-  background: #E7F3FC;
-}
-
-:root[data-skin="crayon"] .crayon-hero-pill.is-yellow {
-  background: #FFF1BD;
-}
-
-:root[data-skin="crayon"] .crayon-hero-art {
-  width: 152px;
-  flex-shrink: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  position: relative;
-  z-index: 2;
-}
-
-:root[data-skin="crayon"] .crayon-hero-img {
-  width: 150px;
-  height: auto;
-  object-fit: contain;
-  filter: drop-shadow(2px 4px 0 rgba(47, 42, 38, 0.1));
-}
-
-/* 二级切换与列表 */
-:root[data-skin="crayon"] .sub-tabs {
-  background: #FFF5D8;
-  border: 2px solid #2F2A26;
-  box-shadow: 3px 3px 0 rgba(92, 164, 214, 0.34);
-  padding: 4px;
-}
-
-:root[data-skin="crayon"] .sub-tab-btn {
-  font-weight: 700;
-  color: #5B524A;
-}
-
-:root[data-skin="crayon"] .sub-tab-btn.is-active {
-  background: #FFD166;
-  color: #2F2A26;
-  border: 1.5px solid #2F2A26;
-  box-shadow: 0 2px 0 #2F2A26;
-}
-
-:root[data-skin="crayon"] .section-title {
-  color: #2F2A26;
-  font-weight: 800;
-}
-
-:root[data-skin="crayon"] .section-meta {
-  color: #5CA4D6;
-  font-weight: 800;
-}
-
-:root[data-skin="crayon"] .check-circle {
-  border-width: 2px;
-}
-
-:root[data-skin="crayon"] .habit-row.is-done .check-circle {
-  border-color: #2F2A26;
-  box-shadow: 1px 1px 0 #2F2A26;
-}
-
-:root[data-skin="crayon"] .habit-row.is-done .habit-title {
-  color: #8B8177;
-  text-decoration-color: #E25546;
-}
-
-/* 口令门：绘本蜡笔卡片 */
-:root[data-skin="crayon"] .gate-screen {
-  background-color: #FFFBF0;
-}
-
-:root[data-skin="crayon"] .gate-card {
-  position: relative;
-  background: #FFFFFF;
-  border: 2.5px solid #2F2A26;
-  border-radius: 26px;
-  padding: 28px 24px 24px;
-  box-shadow: 6px 6px 0 #FFD166;
-}
-
-:root[data-skin="crayon"] .gate-art {
-  width: 146px;
-  height: 146px;
-  object-fit: contain;
-  margin: 0 auto 10px;
-  filter: drop-shadow(3px 5px 0 rgba(47, 42, 38, 0.1));
-}
-
-:root[data-skin="crayon"] .gate-eyebrow {
-  display: inline-block;
-  background: #E7F3FC;
-  color: #2F2A26;
-  border: 1.5px solid #2F2A26;
-  padding: 4px 12px;
-  border-radius: 999px;
-  font-size: 12px;
-  font-weight: 800;
-  margin-bottom: 10px;
-}
-
-:root[data-skin="crayon"] .gate-title {
-  color: #2F2A26;
-  font-weight: 900;
-}
-
-:root[data-skin="crayon"] .gate-input {
-  background: #FFFBF0;
-  border: 2px solid #2F2A26;
-  border-radius: 14px;
-  color: #2F2A26;
-  font-weight: 700;
-}
-
-:root[data-skin="crayon"] .gate-input:focus {
-  border-color: #E25546;
-  box-shadow: 0 0 0 3px rgba(226, 85, 70, 0.18);
-}
-
-:root[data-skin="crayon"] .bottom-nav {
-  background: linear-gradient(transparent, #FFFBF0 22%);
-}
-
-:root[data-skin="crayon"] .nav-item.is-active {
-  border: 1.5px solid #2F2A26;
-}
-
-:root[data-skin="crayon"] .pill-tag {
-  background: #E7F3FC;
-  color: #2F2A26;
-  border: 1.5px solid #2F2A26;
-}
-
-@media (max-width: 370px) {
-  :root[data-skin="crayon"] .crayon-hero-art,
-  :root[data-skin="crayon"] .crayon-hero-img {
-    width: 130px;
-  }
-  :root[data-skin="crayon"] .crayon-hero-num {
-    font-size: 32px;
-  }
+@media(max-width:370px){
+  :root[data-skin="crayon"] .crayon-hero-art{width:45%}
+  :root[data-skin="crayon"] .backup-btn-row{flex-wrap:wrap}
+  :root[data-skin="crayon"] .backup-btn-row > *{flex:auto}
+  :root[data-skin="crayon"] .crayon-date-sub{max-width:145px}
 }

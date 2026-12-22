@@ -1,4 +1,4 @@
-const CACHE_NAME = "jinrixiaoji-v4";
+const CACHE_NAME = "jinrixiaoji-v5";
 const PRECACHE_ASSETS = [
   "./",
   "./index.html",
@@ -51,14 +51,14 @@ const PRECACHE_ASSETS = [
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
-    caches.open(CACHE_NAME).then((cache) => cache.addAll(PRECACHE_ASSETS)).then(() => self.skipWaiting())
+    caches.open(CACHE_NAME).then((cache) => cache.addAll(PRECACHE_ASSETS.map(url => new Request(url, { cache: "reload" })))).then(() => self.skipWaiting())
   );
 });
 
 self.addEventListener("activate", (event) => {
   event.waitUntil(
     caches.keys().then((keys) =>
-      Promise.all(keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k)))
+      Promise.all(keys.filter((k) => /^jinrixiaoji-v\d+$/.test(k) && k !== CACHE_NAME).map((k) => caches.delete(k)))
     ).then(() => self.clients.claim())
   );
 });

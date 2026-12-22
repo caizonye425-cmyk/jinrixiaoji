@@ -1,18 +1,18 @@
-/* 皮肤 4：焦糖治愈小熊 · Honey Bear（暖奶油米白 + 焦糖深棕 + 蜂蜜浅金，零大面积绿底） */
+/* 皮肤 4：轻松熊 · Rilakkuma（暖奶油米白 + 焦糖深棕 + 蜂蜜浅金，零大面积绿底） */
 :root[data-skin="bear"] {
   --font-sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", -apple-system, sans-serif;
   --font-display: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
   --title-tracking: 0.01em;
 
-  --bg-page: #FBF6EE;
+  --bg-page: #FCF6EC;
   --surface-card: #FFFDF9;
   --surface-muted: #F5EBDC;
   --pill-bg: #F6E2B8;
 
-  --text-primary: #5E3A24;
+  --text-primary: #6B4226;
   --text-secondary: #7B4E32;
-  --text-muted: #A37D60;
-  --accent-strong: #5E3A24;
+  --text-muted: #886045;
+  --accent-strong: #6B4226;
   --accent-text: #7B4E32;
 
   --border-subtle: rgba(123, 78, 50, 0.13);
@@ -20,34 +20,34 @@
 
   /* 记账 / 首页暖奶油蜂蜜主卡 */
   --hero-bg: linear-gradient(135deg, #FFFDF9 0%, #FFF7E8 56%, #FAECD1 100%);
-  --hero-text: #5E3A24;
+  --hero-text: #6B4226;
   --hero-subtext: #8C6345;
   --hero-border: rgba(212, 166, 102, 0.42);
   --hero-pill-bg: rgba(246, 226, 184, 0.72);
-  --hero-pill-text: #5E3A24;
+  --hero-pill-text: #6B4226;
   --hero-ring-backdrop: rgba(255, 253, 249, 0.92);
   --hero-ring-track: #F2E2C6;
-  --hero-ring-fill: #E8A849;
-  --hero-ring-text-color: #5E3A24;
+  --hero-ring-fill: #F4C65D;
+  --hero-ring-text-color: #6B4226;
   --hero-shadow: 0 8px 24px rgba(94, 58, 36, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.9);
 
   /* 按钮与勾选（焦糖主按钮 + 蜂蜜金勾选态） */
-  --btn-primary-bg: #5E3A24;
+  --btn-primary-bg: #6B4226;
   --btn-primary-text: #FFFDF9;
   --btn-primary-shadow: 0 6px 16px rgba(94, 58, 36, 0.18);
   --check-border: #CAA27A;
-  --check-done-bg: #E8A849;
+  --check-done-bg: #F4C65D;
 
   /* 控件与热力图（蜂蜜浅金到焦糖深棕，零大面积绿色） */
   --seg-bg: #F3E8D7;
   --seg-active-bg: #FFFDF9;
-  --seg-active-text: #5E3A24;
+  --seg-active-text: #6B4226;
   --seg-active-shadow: 0 3px 10px rgba(94, 58, 36, 0.09);
 
   --heat-0: #F4EAD9;
   --heat-1: #F6E2B8;
-  --heat-2: #E8A849;
-  --heat-2-text: #FFFFFF;
+  --heat-2: #F4C65D;
+  --heat-2-text: #6B4226;
   --heat-3: #7B4E32;
   --heat-3-text: #FFFFFF;
 
@@ -66,280 +66,68 @@
   --nav-pill-radius: 20px;
   --nav-text: #9C795F;
   --nav-active-bg: #F6E2B8;
-  --nav-active-text: #5E3A24;
+  --nav-active-text: #6B4226;
   --nav-active-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.65);
 }
 
-:root[data-skin="bear"] body {
-  background-image:
-    radial-gradient(circle at 12% 6%, rgba(246, 226, 184, 0.34) 0%, transparent 38%),
-    radial-gradient(circle at 92% 18%, rgba(232, 168, 73, 0.12) 0%, transparent 34%),
-    radial-gradient(rgba(163, 125, 96, 0.09) 1px, transparent 1px);
-  background-size: 100% 100%, 100% 100%, 22px 22px;
-}
 
-/* 顶部温和手账页眉 */
-:root[data-skin="bear"] .bear-header {
-  margin-bottom: 10px;
-}
+:root[data-skin="bear"] body { background-image: linear-gradient(90deg,#d39b5217 1px,transparent 1px),linear-gradient(#d39b5217 1px,transparent 1px);
+  background-size:19px 19px; }
+:root[data-skin="bear"] .bear-brand-row { display:flex; align-items:center; gap:8px }
+:root[data-skin="bear"] .bear-date-sub { display:block; font-size:12px; margin-top:3px; color:var(--text-secondary) }
+:root[data-skin="bear"] .bear-en-tag,
+:root[data-skin="bear"] .gate-eyebrow { display:inline-block; padding:3px 9px; font-size:12px; font-weight:800; border-radius:20px; letter-spacing:.04em; color:var(--text-primary); background:#ffe2e2 }
+:root[data-skin="bear"] .bear-hero-card { gap:6px; margin-bottom:14px; position:relative; padding:15px 10px 15px 16px }
+:root[data-skin="bear"] .bear-hero-left { position:relative; flex:1; min-width:0; }
+:root[data-skin="bear"] .bear-hero-kicker { display:inline-flex; align-items:center; gap:6px; font-weight:bold; font-size:14px }
+:root[data-skin="bear"] .bear-hero-metrics { display:flex; align-items:baseline; gap:6px; margin:3px 0 7px; font-weight:800 }
+:root[data-skin="bear"] .bear-hero-num { font-size:40px; line-height:1; }
+:root[data-skin="bear"] .bear-hero-slash { font-size:14px; color:var(--text-secondary) }
+:root[data-skin="bear"] .bear-bar-track { background:var(--hero-ring-track); height:10px; overflow:hidden; border-radius:20px; margin-bottom:9px }
+:root[data-skin="bear"] .bear-bar-fill { height:100%; border-radius:inherit; transition:width .3s ease }
+:root[data-skin="bear"] .bear-hero-pills { display:flex; flex-wrap:wrap; gap:4px }
+:root[data-skin="bear"] .bear-hero-pill { font-size:12px; font-weight:bold; padding:2px 5px; border-radius:10px; white-space:nowrap }
+:root[data-skin="bear"] .bear-hero-art { flex:none; width:52%; position:relative }
+:root[data-skin="bear"] .bear-hero-img { display:block; width:100%; object-fit:contain; filter:drop-shadow(0 3px 1px #69381714) }
+:root[data-skin="bear"] .habit-row:not(:last-child) {border-bottom-style:dashed}
+:root[data-skin="bear"] .section-head .section-title { position:relative; isolation:isolate; }
+:root[data-skin="bear"] .section-head .section-title::after { content:"";position:absolute;inset:auto -3px 1px;height:8px;transform:rotate(-3deg);background:#f4c65d85;border-radius:5px;z-index:-1 }
+:root[data-skin="bear"] .section-meta { color:var(--text-secondary);font-weight:700 }
+:root[data-skin="bear"] .gate-card {position:relative;padding:27px 24px;}
+:root[data-skin="bear"] .gate-art {display:block;width:clamp(132px,23vh,192px);height:auto;margin:0 auto 15px}
+:root[data-skin="bear"] .gate-eyebrow {margin-bottom:10px;padding:4px 14px}
+:root[data-skin="bear"] .gate-input {background:var(--bg-page);border:2px solid var(--border-strong);border-radius:16px}
+:root[data-skin="bear"] .gate-input:focus {border-color:var(--accent-strong)}
+:root[data-skin="bear"] .gate-hint {font-size:12px}
+:root[data-skin="bear"] .bottom-nav {background:linear-gradient(transparent,var(--bg-page) 23%)}
+:root[data-skin="bear"] .backup-btn-row > * {padding-inline:5px;gap:4px;min-width:0;white-space:normal}
+:root[data-skin="bear"] .backup-btn-row .btn-primary {flex:1.34}
+:root[data-skin="bear"] .skin-switch-link {flex-shrink:0}
 
-:root[data-skin="bear"] .bear-brand-wrap {
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-  min-width: 0;
-}
+:root[data-skin="bear"] .card,
+:root[data-skin="bear"] .bear-hero-card,
+:root[data-skin="bear"] .gate-card { background:#fffdf8;border:1.5px solid #d6ab7b;box-shadow:0 3px 0 #dbb58566,inset 0 0 0 3px #fffbf4,inset 0 0 0 4px #f8e7c9 }
+:root[data-skin="bear"] .bear-hero-card,
+:root[data-skin="bear"] .gate-card {background:linear-gradient(135deg,#fffefa,#fff1d2)}
+:root[data-skin="bear"] .bear-hero-card::before,
+:root[data-skin="bear"] .gate-card::before {content:"";position:absolute;inset:7px;border:1px dashed #dba86a9e;border-radius:19px;pointer-events:none}
+:root[data-skin="bear"] .gate-card::after {content:"";position:absolute;top:-11px;left:calc(50% - 43px);width:86px;height:25px;transform:rotate(-5deg);background:repeating-linear-gradient(45deg,#e89aa6ce 0 7px,#ffc5ccdd 7px 14px)}
+:root[data-skin="bear"] .bear-hero-dot {height:9px;width:9px;border-radius:50%;background:#e89aa6;box-shadow:inset 0 -2px #c16a77}
+:root[data-skin="bear"] .bear-hero-pill {background:#ffe9ad}
+:root[data-skin="bear"] .bear-hero-pill:last-child {background:#fbe0df}
+:root[data-skin="bear"] .bear-bar-fill {background:repeating-linear-gradient(120deg,#f4c65d 0 7px,#ffda8c 7px 11px)}
+:root[data-skin="bear"] .btn-chip,
+:root[data-skin="bear"] .sub-tabs {border:1px solid #d8b78e;background-color:#f9ebd4}
+:root[data-skin="bear"] .btn-chip {background:#fffdf8}
+:root[data-skin="bear"] .habit-row.is-done .check-circle {color:#6b4226; box-shadow:inset 0 0 0 2px #ffe295}
+:root[data-skin="bear"] .habit-row.is-done .habit-title {text-decoration-color:#dda893;color:#926c53}
+:root[data-skin="bear"] .habit-row {border-color:#e6cdae}
+:root[data-skin="bear"] .gate-eyebrow {background:#ffe29b}
+:root[data-skin="bear"] .gate-title {color:#6b4226}
 
-:root[data-skin="bear"] .bear-brand-row {
-  display: flex;
-  align-items: center;
-  gap: 7px;
-}
-
-:root[data-skin="bear"] .bear-en-tag {
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: #8F5E34;
-  background: #F6E2B8;
-  padding: 2px 8px;
-  border-radius: 999px;
-}
-
-:root[data-skin="bear"] .bear-date-sub {
-  font-size: 12px;
-  color: #9C795F;
-  font-weight: 500;
-}
-
-:root[data-skin="bear"] .btn-chip {
-  background: #FFFDF9;
-  border: 1.5px solid rgba(123, 78, 50, 0.22);
-  color: #5E3A24;
-  box-shadow: 0 2px 6px rgba(94, 58, 36, 0.05);
-}
-
-:root[data-skin="bear"] .btn-icon-solid {
-  background: #5E3A24;
-  color: #FFFDF9;
-  box-shadow: 0 4px 12px rgba(94, 58, 36, 0.2);
-}
-
-/* 焦糖治愈小熊专属今日 Hero 卡片 */
-:root[data-skin="bear"] .bear-hero-card {
-  position: relative;
-  padding: 16px 14px 15px 18px;
-  margin-bottom: 12px;
-  gap: 6px;
-  border: 1.5px solid rgba(212, 166, 102, 0.44);
-  background: linear-gradient(135deg, #FFFDF9 0%, #FFF7E7 58%, #FCECD0 100%);
-  box-shadow: 0 10px 24px rgba(94, 58, 36, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.92);
-}
-
-:root[data-skin="bear"] .bear-hero-card::before {
-  content: "";
-  position: absolute;
-  inset: 6px;
-  border-radius: 20px;
-  border: 1px dashed rgba(201, 146, 76, 0.34);
-  pointer-events: none;
-}
-
-:root[data-skin="bear"] .bear-hero-left {
-  flex: 1;
-  min-width: 0;
-  position: relative;
-  z-index: 2;
-}
-
-:root[data-skin="bear"] .bear-hero-kicker {
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
-  font-size: 12px;
-  font-weight: 700;
-  color: #7B4E32;
-  margin-bottom: 4px;
-}
-
-:root[data-skin="bear"] .bear-hero-dot {
-  width: 7px;
-  height: 7px;
-  border-radius: 999px;
-  background: #E8A849;
-}
-
-:root[data-skin="bear"] .bear-hero-metrics {
-  display: flex;
-  align-items: baseline;
-  gap: 6px;
-  margin-bottom: 8px;
-}
-
-:root[data-skin="bear"] .bear-hero-num {
-  font-size: 38px;
-  font-weight: 800;
-  line-height: 1;
-  color: #5E3A24;
-  letter-spacing: -0.03em;
-}
-
-:root[data-skin="bear"] .bear-hero-slash {
-  font-size: 13px;
-  font-weight: 600;
-  color: #8E6547;
-}
-
-:root[data-skin="bear"] .bear-bar-track {
-  width: 100%;
-  max-width: 162px;
-  height: 8px;
-  border-radius: 999px;
-  background: #F1E1C4;
-  overflow: hidden;
-  margin-bottom: 9px;
-}
-
-:root[data-skin="bear"] .bear-bar-fill {
-  height: 100%;
-  border-radius: 999px;
-  background: linear-gradient(90deg, #E8A849 0%, #C97D32 100%);
-  transition: width 0.35s ease;
-}
-
-:root[data-skin="bear"] .bear-hero-pills {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 5px;
-}
-
-:root[data-skin="bear"] .bear-hero-pill {
-  font-size: 12px;
-  font-weight: 600;
-  color: #6B442B;
-  background: rgba(255, 253, 249, 0.88);
-  border: 1px solid rgba(201, 146, 76, 0.34);
-  padding: 2px 8px;
-  border-radius: 999px;
-  white-space: nowrap;
-}
-
-:root[data-skin="bear"] .bear-hero-art {
-  width: 158px;
-  flex-shrink: 0;
-  display: flex;
-  align-items: flex-end;
-  justify-content: center;
-  position: relative;
-  z-index: 2;
-  margin-right: -2px;
-}
-
-:root[data-skin="bear"] .bear-hero-img {
-  width: 158px;
-  height: auto;
-  object-fit: contain;
-  filter: drop-shadow(0 6px 10px rgba(94, 58, 36, 0.14));
-}
-
-/* 卡片与列表柔润手账感 */
-:root[data-skin="bear"] .card {
-  border: 1.5px solid rgba(196, 154, 108, 0.24);
-  box-shadow: 0 4px 14px rgba(94, 58, 36, 0.05);
-}
-
-:root[data-skin="bear"] .sub-tabs {
-  border: 1.5px solid rgba(196, 154, 108, 0.24);
-  padding: 4px;
-}
-
-:root[data-skin="bear"] .sub-tab-btn.is-active {
-  color: #5E3A24;
-  border: 1px solid rgba(232, 168, 73, 0.36);
-}
-
-:root[data-skin="bear"] .section-title {
-  color: #5E3A24;
-}
-
-:root[data-skin="bear"] .habit-row.is-done .habit-title {
-  color: #A37D60;
-  text-decoration-color: #D7B489;
-}
-
-:root[data-skin="bear"] .check-circle {
-  border-width: 2px;
-}
-
-/* 口令门：奶油蜂蜜小熊卡片 */
-:root[data-skin="bear"] .gate-screen {
-  background: radial-gradient(circle at 50% 18%, #FFF7E4 0%, #FBF6EE 66%);
-}
-
-:root[data-skin="bear"] .gate-card {
-  position: relative;
-  background: linear-gradient(160deg, #FFFDF9 0%, #FFF7E9 100%);
-  border: 1.5px solid rgba(212, 166, 102, 0.5);
-  border-radius: 28px;
-  padding: 28px 24px 24px;
-  box-shadow: 0 18px 40px rgba(94, 58, 36, 0.11), inset 0 1px 0 #FFFFFF;
-}
-
-:root[data-skin="bear"] .gate-card::before {
-  content: "";
-  position: absolute;
-  inset: 8px;
-  border-radius: 21px;
-  border: 1.5px dashed rgba(212, 166, 102, 0.36);
-  pointer-events: none;
-}
-
-:root[data-skin="bear"] .gate-art {
-  width: 136px;
-  height: 150px;
-  object-fit: contain;
-  margin: 0 auto 10px;
-  filter: drop-shadow(0 8px 14px rgba(94, 58, 36, 0.14));
-}
-
-:root[data-skin="bear"] .gate-eyebrow {
-  display: inline-block;
-  background: #F6E2B8;
-  color: #5E3A24;
-  padding: 4px 12px;
-  border-radius: 999px;
-  font-size: 12px;
-  font-weight: 700;
-  margin-bottom: 10px;
-}
-
-:root[data-skin="bear"] .gate-title {
-  color: #5E3A24;
-}
-
-:root[data-skin="bear"] .gate-input {
-  background: #FFFDF9;
-  border: 1.5px solid rgba(163, 125, 96, 0.36);
-  border-radius: 16px;
-  color: #5E3A24;
-}
-
-:root[data-skin="bear"] .gate-input:focus {
-  border-color: #E8A849;
-  box-shadow: 0 0 0 3px rgba(232, 168, 73, 0.22);
-}
-
-:root[data-skin="bear"] .bottom-nav {
-  background: linear-gradient(transparent, #FBF6EE 22%);
-}
-
-@media (max-width: 370px) {
-  :root[data-skin="bear"] .bear-hero-art,
-  :root[data-skin="bear"] .bear-hero-img {
-    width: 136px;
-  }
-  :root[data-skin="bear"] .bear-hero-num {
-    font-size: 32px;
-  }
+@media(max-width:370px){
+  :root[data-skin="bear"] .bear-hero-art{width:45%}
+  :root[data-skin="bear"] .backup-btn-row{flex-wrap:wrap}
+  :root[data-skin="bear"] .backup-btn-row > *{flex:auto}
+  :root[data-skin="bear"] .bear-date-sub{max-width:145px}
 }

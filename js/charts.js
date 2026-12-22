@@ -1,5 +1,5 @@
 /**
- * 轻量级高清晰度 SVG 统计图表引擎（零外部依赖，自适应三套皮肤配色）
+ * 轻量级高清晰度 SVG 统计图表引擎（零外部依赖，自适应五套皮肤配色）
  */
 window.ChartKit = {
   getPalette(skinId) {
@@ -10,10 +10,10 @@ window.ChartKit = {
       return ["#8E3147", "#C67B88", "#A3623A", "#D9A59B", "#6B4A53", "#C7926A", "#9E5E73", "#B98A82"];
     }
     if (skinId === "bear") {
-      return ["#5E3A24", "#E8A849", "#9A633C", "#D6A15C", "#7B4E32", "#C9853B", "#B88A64", "#E5C694"];
+      return ["#6B4226", "#F4C65D", "#E89AA6", "#D6A15C", "#7B4E32", "#C9853B", "#B88A64", "#E5C694"];
     }
     if (skinId === "crayon") {
-      return ["#E25546", "#5CA4D6", "#F2B63D", "#2F2A26", "#EB8A5E", "#7C93D6", "#D96B84", "#A47B5B"];
+      return ["#E5483F", "#4DA6DE", "#FFD24C", "#2B2623", "#EB8A5E", "#7C93D6", "#F28BB2", "#A47B5B"];
     }
     // Apple Graphite：克制高级灰阶 + 暖琥珀/ slate 点缀（绝不用大片绿色）
     return ["#2C3038", "#5A6270", "#8B93A1", "#C48A47", "#48556A", "#A8B0BD", "#76695D", "#3B4252"];
