@@ -218,20 +218,48 @@
     }
 
     renderPasscodeGate() {
+      const gateArtHtml = this.skinId === "retro"
+        ? `<div class="seal-band"><img class="gate-art" src="assets/stickers/retro-ribbon.png" alt="" /></div>`
+        : `<img class="gate-art" src="${this.skin.gateImg || this.skin.heroImg}" alt="${esc(this.skin.heroAlt)}" />`;
+      const gateEyebrow = this.skinId === "bear"
+        ? "Honey Bear · 焦糖治愈小熊"
+        : this.skinId === "crayon"
+          ? "Crayon Days · 手绘蜡笔童趣"
+          : `${esc(CFG.name)} · ${esc(this.skin.label)}版`;
+      const gateTitle = this.skinId === "retro"
+        ? "开启我的甜美手账"
+        : this.skinId === "bear"
+          ? "开启小熊治愈日常"
+          : this.skinId === "crayon"
+            ? "翻开今天的小绘本"
+            : "输入专属口令解锁";
+      const gateDesc = this.skinId === "retro"
+        ? "首次打开需要口令。打卡和手账保存在这台设备上，换机前请先备份。"
+        : (this.skinId === "bear" || this.skinId === "crayon")
+          ? "一次验证后本机永久免输，所有打卡与手账数据均离线保存在你的设备本地。"
+          : "一次验证后本机永久免输，所有打卡与手账数据均离线保存在你的设备本地。";
+      const gatePlaceholder = (this.skinId === "bear" || this.skinId === "crayon")
+        ? "请输入专属皮肤口令"
+        : "请输入 6 位皮肤口令";
+      const gateHint = this.skinId === "retro"
+        ? "口令随购买提供，字母不分大小写"
+        : (this.skinId === "bear" || this.skinId === "crayon")
+          ? "提示：输入购买后获取的专属口令（不区分大小写）"
+          : "提示：输入购买后获取的 6 位口令（不区分大小写）";
       return `
         <div class="gate-screen">
           <div class="gate-card">
-            ${this.skinId === "retro" ? `<div class="seal-band"><img class="gate-art" src="assets/stickers/retro-ribbon.png" alt="" /></div>` : `<img class="gate-art" src="${this.skin.heroImg}" alt="${esc(this.skin.heroAlt)}" />`}
-            <div class="gate-eyebrow">${esc(CFG.name)} · ${esc(this.skin.label)}版</div>
-            <h1 class="gate-title">${this.skinId === "retro" ? "开启我的甜美手账" : "输入专属口令解锁"}</h1>
-            <p class="gate-desc">${this.skinId === "retro" ? "首次打开需要口令。打卡和手账保存在这台设备上，换机前请先备份。" : "一次验证后本机永久免输，所有打卡与手账数据均离线保存在你的设备本地。"}</p>
+            ${gateArtHtml}
+            <div class="gate-eyebrow">${gateEyebrow}</div>
+            <h1 class="gate-title">${gateTitle}</h1>
+            <p class="gate-desc">${gateDesc}</p>
             <form class="gate-form" data-form="unlock-skin">
               <input
                 type="text"
                 name="code"
                 maxlength="12"
                 autocomplete="off"
-                placeholder="请输入 6 位皮肤口令"
+                placeholder="${gatePlaceholder}"
                 class="gate-input"
                 aria-label="皮肤解锁口令"
                 required
@@ -239,7 +267,7 @@
               <button type="submit" class="btn-primary btn-block">立即解锁进入</button>
             </form>
             <p class="gate-error" id="gate-error" role="alert"></p>
-            <div class="gate-hint">${this.skinId === "retro" ? "口令随购买提供，字母不分大小写" : "提示：输入购买后获取的 6 位口令（不区分大小写）"}</div>
+            <div class="gate-hint">${gateHint}</div>
           </div>
         </div>
       `;
@@ -381,6 +409,86 @@
                 <div class="heytea-bar-fill" style="width:${pct}%"></div>
               </div>
               <span class="heytea-bar-meta">专注 ${this.state.pomodoro.todayMinutes}分</span>
+            </div>
+          </section>
+
+          ${subTabsHtml}
+          ${subContent}
+        `;
+      }
+
+      // 焦糖治愈小熊 · Honey Bear 专属暖奶油手账页眉与趴趴小熊主卡
+      if (this.skinId === "bear") {
+        return `
+          <header class="compact-header bear-header">
+            <div class="bear-brand-wrap">
+              <div class="bear-brand-row">
+                <h1 class="brand-title">${esc(CFG.name)}</h1>
+                <span class="bear-en-tag">Honey Bear</span>
+              </div>
+              <span class="bear-date-sub">${esc(formatCNDate(today))} · 慢悠悠记今天</span>
+            </div>
+            <div class="header-actions">
+              <button type="button" class="btn-chip" data-action="open-add-expense">+ 记一笔</button>
+              <button type="button" class="btn-icon-solid" data-action="open-add-habit" aria-label="添加新习惯" title="添加习惯">${ICONS.plus}</button>
+            </div>
+          </header>
+
+          <section class="hero-card bear-hero-card">
+            <div class="bear-hero-left">
+              <div class="bear-hero-kicker"><span class="bear-hero-dot"></span>今日小熊打卡</div>
+              <div class="bear-hero-metrics">
+                <span class="bear-hero-num">${doneCount}</span>
+                <span class="bear-hero-slash">/ ${totalHabits} 项 · ${pct}%</span>
+              </div>
+              <div class="bear-bar-track"><div class="bear-bar-fill" style="width:${pct}%"></div></div>
+              <div class="bear-hero-pills">
+                <span class="bear-hero-pill">本月 ${monthDays} 天</span>
+                <span class="bear-hero-pill">专注 ${this.state.pomodoro.todayMinutes} 分</span>
+              </div>
+            </div>
+            <div class="bear-hero-art">
+              <img class="bear-hero-img" src="${this.skin.heroImg}" alt="${esc(this.skin.heroAlt)}" />
+            </div>
+          </section>
+
+          ${subTabsHtml}
+          ${subContent}
+        `;
+      }
+
+      // 手绘蜡笔童趣 · Crayon Days 专属绘本涂鸦页眉与小白狗小恐龙主卡
+      if (this.skinId === "crayon") {
+        return `
+          <header class="compact-header crayon-header">
+            <div class="crayon-brand-wrap">
+              <div class="crayon-brand-row">
+                <h1 class="brand-title">${esc(CFG.name)}</h1>
+                <span class="crayon-badge">Crayon Days</span>
+              </div>
+              <span class="crayon-date-sub">${esc(formatCNDate(today))} · 今日份小绘本</span>
+            </div>
+            <div class="header-actions">
+              <button type="button" class="btn-chip" data-action="open-add-expense">+ 记一笔</button>
+              <button type="button" class="btn-icon-solid" data-action="open-add-habit" aria-label="添加新习惯" title="添加习惯">${ICONS.plus}</button>
+            </div>
+          </header>
+
+          <section class="hero-card crayon-hero-card">
+            <div class="crayon-hero-left">
+              <div class="crayon-hero-kicker">★ 今日涂鸦打卡</div>
+              <div class="crayon-hero-metrics">
+                <span class="crayon-hero-num">${doneCount}</span>
+                <span class="crayon-hero-slash">/ ${totalHabits} 项 · ${pct}%</span>
+              </div>
+              <div class="crayon-bar-track"><div class="crayon-bar-fill" style="width:${pct}%"></div></div>
+              <div class="crayon-hero-pills">
+                <span class="crayon-hero-pill is-blue">本月 ${monthDays} 天</span>
+                <span class="crayon-hero-pill is-yellow">专注 ${this.state.pomodoro.todayMinutes} 分</span>
+              </div>
+            </div>
+            <div class="crayon-hero-art">
+              <img class="crayon-hero-img" src="${this.skin.heroImg}" alt="${esc(this.skin.heroAlt)}" />
             </div>
           </section>
 
@@ -1371,6 +1479,24 @@
           icon: "./assets/icons/icon-retro-192.png",
           swatch: "#8B2D42",
           free: false
+        },
+        {
+          id: "bear",
+          name: "焦糖治愈小熊 Honey Bear",
+          desc: "暖奶油焦糖 · 蜂蜜松饼小熊",
+          href: "./bear.html",
+          icon: "./assets/icons/icon-bear-192.png",
+          swatch: "#FBF6EE",
+          free: false
+        },
+        {
+          id: "crayon",
+          name: "手绘蜡笔童趣 Crayon Days",
+          desc: "奶黄绘本纸 · 小白狗与小恐龙",
+          href: "./crayon.html",
+          icon: "./assets/icons/icon-crayon-192.png",
+          swatch: "#FFFBF0",
+          free: false
         }
       ];
 
@@ -1379,9 +1505,9 @@
           <div class="card-head-row">
             <div>
               <h2 class="section-title sm">外观皮肤</h2>
-              <div class="row-sub">3 套独立视觉，数据可随时用 JSON 互导</div>
+              <div class="row-sub">5 套独立视觉，数据可随时用 JSON 互导</div>
             </div>
-            <span class="pill-tag sm">3 套可选</span>
+            <span class="pill-tag sm">5 套可选</span>
           </div>
           <div class="skin-gallery-list">
             ${skinEntries.map((sk) => {

@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
   <meta name="theme-color" content="#F4F5F7" />
-  <title>今日小记 · 三皮肤总预览工作台</title>
+  <title>今日小记 · 五皮肤总预览工作台</title>
   <link rel="icon" type="image/png" href="assets/icons/icon-apple-192.png" />
   <style>
     *, *::before, *::after { box-sizing: border-box; }
@@ -121,7 +121,7 @@
     }
     .entry-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
       gap: 10px;
     }
     .entry-box {
@@ -194,12 +194,14 @@
     <div class="studio-top-inner">
       <div class="studio-brand">
         <h1 id="studio-app-name">今日小记</h1>
-        <span class="studio-tag">三皮肤横评工作台</span>
+        <span class="studio-tag">五皮肤横评工作台</span>
       </div>
       <div class="skin-switcher" role="tablist">
         <button type="button" class="skin-btn is-active" data-skin-url="apple.html">苹果极简 · 石墨灰</button>
-        <button type="button" class="skin-btn" data-skin-url="heytea.html?preview=1">喜茶风 · 手绘纸感</button>
+        <button type="button" class="skin-btn" data-skin-url="heytea.html?preview=1">喜茶风 · DAYBOOK</button>
         <button type="button" class="skin-btn" data-skin-url="retro.html?preview=1">复古甜美 · 奶油梅红</button>
+        <button type="button" class="skin-btn" data-skin-url="bear.html?preview=1">焦糖小熊 · Honey Bear</button>
+        <button type="button" class="skin-btn" data-skin-url="crayon.html?preview=1">手绘蜡笔 · Crayon Days</button>
       </div>
     </div>
   </header>
@@ -212,18 +214,18 @@
     <aside class="info-panel">
       <div class="panel-card">
         <h2>独立售卖入口与测试口令</h2>
-        <p>三套皮肤共用 1 套纯本地离线功能内核（IndexedDB + localStorage），各自独立 HTML 入口与 PWA 桌面图标，可直接部署 GitHub Pages 对应不同商品卡。</p>
+        <p>五套皮肤共用 1 套纯本地离线功能内核（IndexedDB + localStorage），各自独立 HTML 入口与 PWA 桌面图标，可直接部署 GitHub Pages 对应不同商品卡。</p>
         <div class="entry-grid">
           <div class="entry-box">
             <strong>1. 苹果极简（石墨灰）</strong>
-            <div class="entry-meta">免口令直进 · 引流免费 / ¥0.99</div>
+            <div class="entry-meta">免口令直进 · 基础引流款</div>
             <div class="entry-links">
               <a class="mini-link" href="apple.html" target="_blank">独立打开</a>
             </div>
           </div>
           <div class="entry-box">
-            <strong>2. 喜茶风手绘</strong>
-            <div class="entry-meta">测试口令：<code>HEYTEA</code> · ¥3.99</div>
+            <strong>2. 喜茶风 DAYBOOK</strong>
+            <div class="entry-meta">测试口令：<code>HEYTEA</code></div>
             <div class="entry-links">
               <a class="mini-link" href="heytea.html?preview=1" target="_blank">免密预览</a>
               <a class="mini-link outline" href="heytea.html" target="_blank">测口令页</a>
@@ -231,10 +233,26 @@
           </div>
           <div class="entry-box">
             <strong>3. 复古甜美</strong>
-            <div class="entry-meta">测试口令：<code>SWEET9</code> · ¥3.99</div>
+            <div class="entry-meta">测试口令：<code>SWEET9</code></div>
             <div class="entry-links">
               <a class="mini-link" href="retro.html?preview=1" target="_blank">免密预览</a>
               <a class="mini-link outline" href="retro.html" target="_blank">测口令页</a>
+            </div>
+          </div>
+          <div class="entry-box">
+            <strong>4. 焦糖治愈小熊</strong>
+            <div class="entry-meta">测试口令：<code>BEAR9</code></div>
+            <div class="entry-links">
+              <a class="mini-link" href="bear.html?preview=1" target="_blank">免密预览</a>
+              <a class="mini-link outline" href="bear.html" target="_blank">测口令页</a>
+            </div>
+          </div>
+          <div class="entry-box">
+            <strong>5. 手绘蜡笔童趣</strong>
+            <div class="entry-meta">测试口令：<code>CRAYON9</code></div>
+            <div class="entry-links">
+              <a class="mini-link" href="crayon.html?preview=1" target="_blank">免密预览</a>
+              <a class="mini-link outline" href="crayon.html" target="_blank">测口令页</a>
             </div>
           </div>
         </div>
@@ -261,7 +279,7 @@
   <script>
     if (window.APP_CONFIG && window.APP_CONFIG.name) {
       document.getElementById("studio-app-name").textContent = window.APP_CONFIG.name;
-      document.title = window.APP_CONFIG.name + " · 三皮肤总预览工作台";
+      document.title = window.APP_CONFIG.name + " · 五皮肤总预览工作台";
     }
     const frame = document.getElementById("preview-frame");
     document.querySelectorAll(".skin-btn").forEach((btn) => {

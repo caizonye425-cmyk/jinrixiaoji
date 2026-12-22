@@ -1,17 +1,23 @@
-const CACHE_NAME = "jinrixiaoji-v3";
+const CACHE_NAME = "jinrixiaoji-v4";
 const PRECACHE_ASSETS = [
   "./",
   "./index.html",
   "./apple.html",
   "./heytea.html",
   "./retro.html",
+  "./bear.html",
+  "./crayon.html",
   "./manifest-apple.json",
   "./manifest-heytea.json",
   "./manifest-retro.json",
+  "./manifest-bear.webmanifest",
+  "./manifest-crayon.webmanifest",
   "./css/base.css",
   "./css/theme-apple.css",
   "./css/theme-heytea.css",
   "./css/theme-retro.css",
+  "./css/theme-bear.css",
+  "./css/theme-crayon.css",
   "./js/config.js",
   "./js/demo-data.js",
   "./js/storage.js",
@@ -27,10 +33,20 @@ const PRECACHE_ASSETS = [
   "./assets/stickers/retro-jam.png",
   "./assets/stickers/retro-ribbon.png",
   "./assets/stickers/retro-stamp.png",
+  "./assets/stickers/bear-hero.png",
+  "./assets/stickers/bear-icon.png",
+  "./assets/stickers/crayon-hero.png",
+  "./assets/stickers/crayon-icon.png",
   "./assets/stickers/demo-food-brunch.jpg",
   "./assets/icons/icon-apple-192.png",
   "./assets/icons/icon-heytea-192.png",
-  "./assets/icons/icon-retro-192.png"
+  "./assets/icons/icon-retro-192.png",
+  "./assets/icons/icon-bear-180.png",
+  "./assets/icons/icon-bear-192.png",
+  "./assets/icons/icon-bear-512.png",
+  "./assets/icons/icon-crayon-180.png",
+  "./assets/icons/icon-crayon-192.png",
+  "./assets/icons/icon-crayon-512.png"
 ];
 
 self.addEventListener("install", (event) => {

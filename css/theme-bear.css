@@ -1,0 +1,345 @@
+/* 皮肤 4：焦糖治愈小熊 · Honey Bear（暖奶油米白 + 焦糖深棕 + 蜂蜜浅金，零大面积绿底） */
+:root[data-skin="bear"] {
+  --font-sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", -apple-system, sans-serif;
+  --font-display: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --title-tracking: 0.01em;
+
+  --bg-page: #FBF6EE;
+  --surface-card: #FFFDF9;
+  --surface-muted: #F5EBDC;
+  --pill-bg: #F6E2B8;
+
+  --text-primary: #5E3A24;
+  --text-secondary: #7B4E32;
+  --text-muted: #A37D60;
+  --accent-strong: #5E3A24;
+  --accent-text: #7B4E32;
+
+  --border-subtle: rgba(123, 78, 50, 0.13);
+  --border-strong: rgba(123, 78, 50, 0.24);
+
+  /* 记账 / 首页暖奶油蜂蜜主卡 */
+  --hero-bg: linear-gradient(135deg, #FFFDF9 0%, #FFF7E8 56%, #FAECD1 100%);
+  --hero-text: #5E3A24;
+  --hero-subtext: #8C6345;
+  --hero-border: rgba(212, 166, 102, 0.42);
+  --hero-pill-bg: rgba(246, 226, 184, 0.72);
+  --hero-pill-text: #5E3A24;
+  --hero-ring-backdrop: rgba(255, 253, 249, 0.92);
+  --hero-ring-track: #F2E2C6;
+  --hero-ring-fill: #E8A849;
+  --hero-ring-text-color: #5E3A24;
+  --hero-shadow: 0 8px 24px rgba(94, 58, 36, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+
+  /* 按钮与勾选（焦糖主按钮 + 蜂蜜金勾选态） */
+  --btn-primary-bg: #5E3A24;
+  --btn-primary-text: #FFFDF9;
+  --btn-primary-shadow: 0 6px 16px rgba(94, 58, 36, 0.18);
+  --check-border: #CAA27A;
+  --check-done-bg: #E8A849;
+
+  /* 控件与热力图（蜂蜜浅金到焦糖深棕，零大面积绿色） */
+  --seg-bg: #F3E8D7;
+  --seg-active-bg: #FFFDF9;
+  --seg-active-text: #5E3A24;
+  --seg-active-shadow: 0 3px 10px rgba(94, 58, 36, 0.09);
+
+  --heat-0: #F4EAD9;
+  --heat-1: #F6E2B8;
+  --heat-2: #E8A849;
+  --heat-2-text: #FFFFFF;
+  --heat-3: #7B4E32;
+  --heat-3-text: #FFFFFF;
+
+  --radius-card: 22px;
+  --radius-hero: 26px;
+  --radius-btn: 16px;
+  --radius-seg: 18px;
+  --shadow-card: 0 4px 14px rgba(94, 58, 36, 0.055);
+  --sticker-shadow: drop-shadow(0 8px 14px rgba(94, 58, 36, 0.14));
+
+  /* 温润奶油手账底栏 */
+  --nav-bg: rgba(255, 253, 249, 0.96);
+  --nav-border: 1.5px solid rgba(212, 166, 102, 0.34);
+  --nav-shadow: 0 10px 28px rgba(94, 58, 36, 0.11), inset 0 1px 0 #FFFFFF;
+  --nav-radius: 28px;
+  --nav-pill-radius: 20px;
+  --nav-text: #9C795F;
+  --nav-active-bg: #F6E2B8;
+  --nav-active-text: #5E3A24;
+  --nav-active-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.65);
+}
+
+:root[data-skin="bear"] body {
+  background-image:
+    radial-gradient(circle at 12% 6%, rgba(246, 226, 184, 0.34) 0%, transparent 38%),
+    radial-gradient(circle at 92% 18%, rgba(232, 168, 73, 0.12) 0%, transparent 34%),
+    radial-gradient(rgba(163, 125, 96, 0.09) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 22px 22px;
+}
+
+/* 顶部温和手账页眉 */
+:root[data-skin="bear"] .bear-header {
+  margin-bottom: 10px;
+}
+
+:root[data-skin="bear"] .bear-brand-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+:root[data-skin="bear"] .bear-brand-row {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+:root[data-skin="bear"] .bear-en-tag {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #8F5E34;
+  background: #F6E2B8;
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+:root[data-skin="bear"] .bear-date-sub {
+  font-size: 12px;
+  color: #9C795F;
+  font-weight: 500;
+}
+
+:root[data-skin="bear"] .btn-chip {
+  background: #FFFDF9;
+  border: 1.5px solid rgba(123, 78, 50, 0.22);
+  color: #5E3A24;
+  box-shadow: 0 2px 6px rgba(94, 58, 36, 0.05);
+}
+
+:root[data-skin="bear"] .btn-icon-solid {
+  background: #5E3A24;
+  color: #FFFDF9;
+  box-shadow: 0 4px 12px rgba(94, 58, 36, 0.2);
+}
+
+/* 焦糖治愈小熊专属今日 Hero 卡片 */
+:root[data-skin="bear"] .bear-hero-card {
+  position: relative;
+  padding: 16px 14px 15px 18px;
+  margin-bottom: 12px;
+  gap: 6px;
+  border: 1.5px solid rgba(212, 166, 102, 0.44);
+  background: linear-gradient(135deg, #FFFDF9 0%, #FFF7E7 58%, #FCECD0 100%);
+  box-shadow: 0 10px 24px rgba(94, 58, 36, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.92);
+}
+
+:root[data-skin="bear"] .bear-hero-card::before {
+  content: "";
+  position: absolute;
+  inset: 6px;
+  border-radius: 20px;
+  border: 1px dashed rgba(201, 146, 76, 0.34);
+  pointer-events: none;
+}
+
+:root[data-skin="bear"] .bear-hero-left {
+  flex: 1;
+  min-width: 0;
+  position: relative;
+  z-index: 2;
+}
+
+:root[data-skin="bear"] .bear-hero-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #7B4E32;
+  margin-bottom: 4px;
+}
+
+:root[data-skin="bear"] .bear-hero-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: #E8A849;
+}
+
+:root[data-skin="bear"] .bear-hero-metrics {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+:root[data-skin="bear"] .bear-hero-num {
+  font-size: 38px;
+  font-weight: 800;
+  line-height: 1;
+  color: #5E3A24;
+  letter-spacing: -0.03em;
+}
+
+:root[data-skin="bear"] .bear-hero-slash {
+  font-size: 13px;
+  font-weight: 600;
+  color: #8E6547;
+}
+
+:root[data-skin="bear"] .bear-bar-track {
+  width: 100%;
+  max-width: 162px;
+  height: 8px;
+  border-radius: 999px;
+  background: #F1E1C4;
+  overflow: hidden;
+  margin-bottom: 9px;
+}
+
+:root[data-skin="bear"] .bear-bar-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #E8A849 0%, #C97D32 100%);
+  transition: width 0.35s ease;
+}
+
+:root[data-skin="bear"] .bear-hero-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+:root[data-skin="bear"] .bear-hero-pill {
+  font-size: 12px;
+  font-weight: 600;
+  color: #6B442B;
+  background: rgba(255, 253, 249, 0.88);
+  border: 1px solid rgba(201, 146, 76, 0.34);
+  padding: 2px 8px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+:root[data-skin="bear"] .bear-hero-art {
+  width: 158px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+  margin-right: -2px;
+}
+
+:root[data-skin="bear"] .bear-hero-img {
+  width: 158px;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 6px 10px rgba(94, 58, 36, 0.14));
+}
+
+/* 卡片与列表柔润手账感 */
+:root[data-skin="bear"] .card {
+  border: 1.5px solid rgba(196, 154, 108, 0.24);
+  box-shadow: 0 4px 14px rgba(94, 58, 36, 0.05);
+}
+
+:root[data-skin="bear"] .sub-tabs {
+  border: 1.5px solid rgba(196, 154, 108, 0.24);
+  padding: 4px;
+}
+
+:root[data-skin="bear"] .sub-tab-btn.is-active {
+  color: #5E3A24;
+  border: 1px solid rgba(232, 168, 73, 0.36);
+}
+
+:root[data-skin="bear"] .section-title {
+  color: #5E3A24;
+}
+
+:root[data-skin="bear"] .habit-row.is-done .habit-title {
+  color: #A37D60;
+  text-decoration-color: #D7B489;
+}
+
+:root[data-skin="bear"] .check-circle {
+  border-width: 2px;
+}
+
+/* 口令门：奶油蜂蜜小熊卡片 */
+:root[data-skin="bear"] .gate-screen {
+  background: radial-gradient(circle at 50% 18%, #FFF7E4 0%, #FBF6EE 66%);
+}
+
+:root[data-skin="bear"] .gate-card {
+  position: relative;
+  background: linear-gradient(160deg, #FFFDF9 0%, #FFF7E9 100%);
+  border: 1.5px solid rgba(212, 166, 102, 0.5);
+  border-radius: 28px;
+  padding: 28px 24px 24px;
+  box-shadow: 0 18px 40px rgba(94, 58, 36, 0.11), inset 0 1px 0 #FFFFFF;
+}
+
+:root[data-skin="bear"] .gate-card::before {
+  content: "";
+  position: absolute;
+  inset: 8px;
+  border-radius: 21px;
+  border: 1.5px dashed rgba(212, 166, 102, 0.36);
+  pointer-events: none;
+}
+
+:root[data-skin="bear"] .gate-art {
+  width: 136px;
+  height: 150px;
+  object-fit: contain;
+  margin: 0 auto 10px;
+  filter: drop-shadow(0 8px 14px rgba(94, 58, 36, 0.14));
+}
+
+:root[data-skin="bear"] .gate-eyebrow {
+  display: inline-block;
+  background: #F6E2B8;
+  color: #5E3A24;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+:root[data-skin="bear"] .gate-title {
+  color: #5E3A24;
+}
+
+:root[data-skin="bear"] .gate-input {
+  background: #FFFDF9;
+  border: 1.5px solid rgba(163, 125, 96, 0.36);
+  border-radius: 16px;
+  color: #5E3A24;
+}
+
+:root[data-skin="bear"] .gate-input:focus {
+  border-color: #E8A849;
+  box-shadow: 0 0 0 3px rgba(232, 168, 73, 0.22);
+}
+
+:root[data-skin="bear"] .bottom-nav {
+  background: linear-gradient(transparent, #FBF6EE 22%);
+}
+
+@media (max-width: 370px) {
+  :root[data-skin="bear"] .bear-hero-art,
+  :root[data-skin="bear"] .bear-hero-img {
+    width: 136px;
+  }
+  :root[data-skin="bear"] .bear-hero-num {
+    font-size: 32px;
+  }
+}

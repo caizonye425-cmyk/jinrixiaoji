@@ -81,6 +81,58 @@ window.APP_CONFIG = {
         { id: "caramel-grid", name: "焦糖格纹", bg: "#FAF2E6", pattern: "grid" },
         { id: "parchment", name: "复古象牙", bg: "#F7EFE3", pattern: "none" }
       ]
+    },
+    bear: {
+      id: "bear",
+      label: "焦糖治愈小熊",
+      shortLabel: "Honey Bear",
+      badge: "口令款",
+      passcode: "BEAR9",
+      themeColor: "#FBF6EE",
+      heroImg: "assets/stickers/bear-hero.png",
+      gateImg: "assets/stickers/bear-icon.png",
+      heroAlt: "趴趴焦糖小熊与蜂蜜松饼",
+      greeting: "慢悠悠打个勾，今天也要好好善待自己。",
+      stickers: [
+        { id: "st-bear-hero", label: "趴趴小熊松饼", src: "assets/stickers/bear-hero.png" },
+        { id: "st-bear-icon", label: "蜂蜜罐小熊", src: "assets/stickers/bear-icon.png" },
+        { id: "st-pudding", label: "焦糖布丁", src: "assets/stickers/retro-pudding.png" },
+        { id: "st-dirty-solo", label: "单杯 Dirty", src: "assets/stickers/heytea-dirty-solo.png" },
+        { id: "st-basque", label: "巴斯克笔记", src: "assets/stickers/heytea-notebook.png" },
+        { id: "st-stamp", label: "复古邮票", src: "assets/stickers/retro-stamp.png" }
+      ],
+      papers: [
+        { id: "honey-cream", name: "暖奶蜂蜜纸", bg: "#FFFDF7", pattern: "dots" },
+        { id: "caramel-note", name: "焦糖横线纸", bg: "#FAF2E4", pattern: "lines" },
+        { id: "waffle-grid", name: "松饼方格纸", bg: "#FFF9EE", pattern: "grid" },
+        { id: "milk-plain", name: "温润奶油纸", bg: "#FBF6EE", pattern: "none" }
+      ]
+    },
+    crayon: {
+      id: "crayon",
+      label: "手绘蜡笔童趣",
+      shortLabel: "Crayon Days",
+      badge: "口令款",
+      passcode: "CRAYON9",
+      themeColor: "#FFFBF0",
+      heroImg: "assets/stickers/crayon-hero.png",
+      gateImg: "assets/stickers/crayon-icon.png",
+      heroAlt: "蜡笔小白狗与玩具小恐龙",
+      greeting: "像小朋友画画一样，高高兴兴记完今天！",
+      stickers: [
+        { id: "st-crayon-hero", label: "小白狗小恐龙", src: "assets/stickers/crayon-hero.png" },
+        { id: "st-crayon-icon", label: "星星便当小白狗", src: "assets/stickers/crayon-icon.png" },
+        { id: "st-milktea", label: "果茶冰饮", src: "assets/stickers/heytea-milktea.png" },
+        { id: "st-jam", label: "草莓果酱", src: "assets/stickers/retro-jam.png" },
+        { id: "st-pudding", label: "焦糖布丁", src: "assets/stickers/retro-pudding.png" },
+        { id: "st-stamp", label: "手账邮票", src: "assets/stickers/retro-stamp.png" }
+      ],
+      papers: [
+        { id: "crayon-butter", name: "奶黄绘本纸", bg: "#FFFBF0", pattern: "dots" },
+        { id: "crayon-grid", name: "童趣方格纸", bg: "#FFFFFF", pattern: "grid" },
+        { id: "crayon-lines", name: "作业本横线", bg: "#FFFDF6", pattern: "lines" },
+        { id: "crayon-sky", name: "晴空浅蓝纸", bg: "#F4FAFE", pattern: "none" }
+      ]
     }
   },
   defaultExpenseCategories: [
