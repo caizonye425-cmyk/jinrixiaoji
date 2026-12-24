@@ -75,7 +75,7 @@ window.LocalStore = {
       } catch (e) {}
     }
     if (!data || typeof data !== "object" || !Array.isArray(data.habits)) {
-      data = window.DemoData.create(skinId);
+      data = window.DemoData.createEmpty(skinId);
       await this.saveState(data, skinId);
     } else {
       data = this.normalizeAndRollover(data, skinId);

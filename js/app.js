@@ -1386,9 +1386,9 @@
           <div class="setting-row">
             <div>
               <div class="row-title">示例数据管理</div>
-              <div class="row-sub">${this.state.isDemoSeeded ? "当前包含演示示例数据，可随时一键清空" : "已为纯净空白记录"}</div>
+              <div class="row-sub">${this.state.isDemoSeeded ? "当前包含演示示例数据，可随时一键清空" : "已为纯净空白记录，可按需载入参考示例"}</div>
             </div>
-            <button type="button" class="btn-ghost sm" data-action="clear-demo-data">${this.state.isDemoSeeded ? "一键清空示例" : "重置示例数据"}</button>
+            <button type="button" class="btn-ghost sm" data-action="clear-demo-data">${this.state.isDemoSeeded ? "一键清空示例" : "载入参考示例"}</button>
           </div>
         </section>
 
@@ -2349,7 +2349,7 @@
             this.activePageId = this.state.journalPages[0].id;
             await this.persist();
             this.render();
-            this.toast("已恢复演示示例数据");
+            this.toast("已载入参考示例数据");
           }
           return;
         }
